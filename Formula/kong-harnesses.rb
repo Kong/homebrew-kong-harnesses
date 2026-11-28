@@ -5,12 +5,12 @@
 class KongHarnesses < Formula
   desc "One-shot OIDC credential helper for local coding agents"
   homepage "https://cloudsmith.io/~kong/repos/kong-harnesses/packages/"
-  version "0.23.2"
+  version "0.23.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-darwin-amd64-tar-gz/versions/0.23.2/kong-harnesses_v0.23.2_darwin_amd64.tar.gz"
-      sha256 "f2c00be079b47a1c6b14944b67ea2d687593b178f0a8b52f0128f1d1ed54ea10"
+      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-darwin-amd64-tar-gz/versions/0.23.3/kong-harnesses_v0.23.3_darwin_amd64.tar.gz"
+      sha256 "47ea0d818146e2b3635b193e8ae4c2b2dde5cd81cb2fee80cbaa7466678bc812"
 
       define_method(:install) do
         bin.install "kong-harnesses"
@@ -19,8 +19,8 @@ class KongHarnesses < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-darwin-arm64-tar-gz/versions/0.23.2/kong-harnesses_v0.23.2_darwin_arm64.tar.gz"
-      sha256 "f0fd2688fedc080b7b8303a69c651118f5735e8d81f1dec10ec6b48101d57c15"
+      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-darwin-arm64-tar-gz/versions/0.23.3/kong-harnesses_v0.23.3_darwin_arm64.tar.gz"
+      sha256 "0a08ccf86cd4a4af98d034ce94ac34a6bc679f5cbdc710e4d4bac17ee84fe63b"
 
       define_method(:install) do
         bin.install "kong-harnesses"
@@ -32,8 +32,8 @@ class KongHarnesses < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-linux-amd64-tar-gz/versions/0.23.2/kong-harnesses_v0.23.2_linux_amd64.tar.gz"
-      sha256 "f6dd5e5142ab4f80bd57293c94449d6653ded934bd738f256e96178b7d843243"
+      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-linux-amd64-tar-gz/versions/0.23.3/kong-harnesses_v0.23.3_linux_amd64.tar.gz"
+      sha256 "0fe5e588f1c26e4f2f95e0b77137f57e679e4f12a86b060dd49336359ef8812b"
       define_method(:install) do
         bin.install "kong-harnesses"
         bin.install_symlink "kong-harnesses" => "agent-auth-cli"
@@ -41,8 +41,8 @@ class KongHarnesses < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-linux-arm64-tar-gz/versions/0.23.2/kong-harnesses_v0.23.2_linux_arm64.tar.gz"
-      sha256 "752a804937d086f60197ad6d2bf316ed6812187102fdb20e9f91cb0ba2266bae"
+      url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-linux-arm64-tar-gz/versions/0.23.3/kong-harnesses_v0.23.3_linux_arm64.tar.gz"
+      sha256 "ec1dd4ea856683b07f7d744326723da9af2b4301ddcfb2524697e3e522c5fe69"
       define_method(:install) do
         bin.install "kong-harnesses"
         bin.install_symlink "kong-harnesses" => "agent-auth-cli"
