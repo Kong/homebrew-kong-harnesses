@@ -2,25 +2,25 @@
 cask "kong-harnesses" do
   binary "kong-harnesses", target: "agent-auth-cli"
 
-  version "0.23.5"
+  version "0.23.6"
 
   on_macos do
     on_arm do
-      sha256 "9bf9a1c46459d5c57edbd94c99223700e1ab7ad5989dd71187cf6d69c651894e"
+      sha256 "7a660130cf5cecd78407b89673618b0972bca5cd44a84e263d6cab955ed16ca6"
       url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-darwin-arm64-tar-gz/versions/#{version}/kong-harnesses_v#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "630562ab9949fba760fa60caac3a654f2dd1aa60448785c52369375b83c40c07"
+      sha256 "8a27a8efeb45af82f70161c650ca18d28f0338c158c50b99cf78e91483d1f676"
       url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-darwin-amd64-tar-gz/versions/#{version}/kong-harnesses_v#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "7a7c31ac23165a0db9db2528ce70d4a1bf044c43f68f991802f6c8554b2afb3b"
+      sha256 "bc53802127c209766068df7496fe4efc980b0d69112736bd8ebf6712b18f1033"
       url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-linux-arm64-tar-gz/versions/#{version}/kong-harnesses_v#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3fd5b64e8aa368a8ab0f0ebdb4fc4411fbaf300ec1055758efe0ef3ac1a8b681"
+      sha256 "a9d29a84d8aea0a82e799e3686d2bf06a3195b399b48d26db1150f10aed81dc7"
       url "https://packages.konghq.com/public/kong-harnesses/raw/names/kong-harnesses-linux-amd64-tar-gz/versions/#{version}/kong-harnesses_v#{version}_linux_amd64.tar.gz"
     end
   end
